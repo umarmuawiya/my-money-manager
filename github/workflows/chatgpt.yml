@@ -1,0 +1,13 @@
+name: ChatGPT Interaction
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v3
+      - name: ChatGPT Integration
+        uses: kxxt/chatgpt-action@v0.3
+        with:
+          openai_api_key: ${{ secrets.OPENAI_API_KEY }}
+
