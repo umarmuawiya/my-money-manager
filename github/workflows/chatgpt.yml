@@ -10,4 +10,4 @@ jobs:
         uses: kxxt/chatgpt-action@v0.3
         with:
           openai_api_key: ${{ secrets.OPENAI_API_KEY }}
-
+split_ true
